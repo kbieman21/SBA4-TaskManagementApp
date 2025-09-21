@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SBA-4</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Task Manager App</h1>
+    </header>
+    <main>
+      <div>
+        <!-- Task Name  -->
+        <input
+          type="text"
+          name="taskName"
+          id="task-name"
+          placeholder="Task Name..."
+        />
+
+        <!-- Categories  -->
+        <select name="category" id="category">
+          <option disabled selected>Category</option>
+          <option value="sport">Sport</option>
+          <option value="diet">Food</option>
+          <option value="study">Study</option>
+        </select>
+
+        <!-- Deadline  -->
+        <input type="date" name="due-date" id="deadline" />
+
+        <!-- Status  -->
+        <select name="status" id="status">
+          <option disabled selected>Status</option>
+          <option value="pending">Pending</option>
+          <option value="inprogress">Inprogress</option>
+          <option value="complete">Completed</option>
+        </select>
+
+        <!-- Add Task Button  -->
+        <button id="add-task-btn">Add Task</button>
+      </div>
+
+      <div>
+        <h2>All Tasks </h2>
+        <ul id="all-task-list">
+
+        </ul>
+      </div>
+      <div>
+        <h3>Filter Tasks</h3>
+        <select id="status-filter">
+          <option disabled selected>Filter by Status</option>
+          <option id="pending-id" value="pending">Pending</option>
+          <option value="inprogress">In Progress</option>
+          <option value="complete">Completed</option>
+        </select>
+        <select id="category-filter">
+          <option disabled selected>Filter by Categories</option>
+          <option value="sport">Sport</option>
+          <option value="diet">Food</option>
+          <option value="study">Study</option>
+        </select>
+        <button id="clear-filters-btn">Clear Filters</button>
+
+      </div>
+
+      <div>
+        <ul id="filtered-task-list">
+
+        </ul>
+      </div>
+    </main>
+  </body>
+</html>
