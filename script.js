@@ -109,6 +109,13 @@ statusFilter.addEventListener("change", filterAndDisplayTask);
 categoryFilter.addEventListener("change", filterAndDisplayTask);
 
 function filterAndDisplayTask() {
+  try{
+
+  }catch{
+
+  }finally{
+    
+  }
   const selectedStatus = statusFilter.value;
   const selectedCategory = categoryFilter.value;
 
