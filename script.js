@@ -109,13 +109,7 @@ statusFilter.addEventListener("change", filterAndDisplayTask);
 categoryFilter.addEventListener("change", filterAndDisplayTask);
 
 function filterAndDisplayTask() {
-  try{
-
-  }catch{
-
-  }finally{
-    
-  }
+ 
   const selectedStatus = statusFilter.value;
   const selectedCategory = categoryFilter.value;
 
@@ -126,8 +120,7 @@ function filterAndDisplayTask() {
   const myFilteredTasks = tasks.filter((task) => {
     //checck if the selected dropdown matches the status or category
     const myFilteredStatus = selectedStatus && task.statuses === selectedStatus;
-    const myFilteredCategory =
-      selectedCategory && task.category === selectedCategory;
+    const myFilteredCategory = selectedCategory && task.category === selectedCategory;
     return myFilteredCategory || myFilteredStatus;
   });
 
